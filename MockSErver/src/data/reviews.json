@@ -1,0 +1,44 @@
+{
+  "reviews": [
+    {
+      "review_id": "RV001",
+      "user_id": "1",
+      "hotel_id": "103",
+      "rating": 4.8,
+      "comment": "It was better last time than this.",
+      "timestamp": "2025-09-23T18:45:00"
+    },
+    {
+      "review_id": "RV003",
+      "user_id": "3",
+      "hotel_id": "105",
+      "rating": 4.9,
+      "comment": "Loved the rooftop dining and ambiance!",
+      "timestamp": "2025-09-28T21:30:00"
+    },
+    {
+      "review_id": "RV004",
+      "user_id": "4",
+      "hotel_id": "102",
+      "rating": 4,
+      "comment": "Clean rooms and friendly staff.",
+      "timestamp": "2025-09-18T08:00:00"
+    },
+    {
+      "review_id": "RV005",
+      "user_id": "5",
+      "hotel_id": "104",
+      "rating": 4.2,
+      "comment": "Peaceful stay with a nice garden view.",
+      "timestamp": "2025-09-22T16:20:00"
+    },
+    {
+      "user_id": "3",
+      "hotel_id": "102",
+      "rating": 4,
+      "comment": "Absolutely loved the stay!\nwill visit again",
+      "timestamp": "2025-09-25T14:30:00",
+      "review_id": "RV1758213282207"
+    }
+  ]
+}

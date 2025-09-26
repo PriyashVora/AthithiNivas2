@@ -1,0 +1,83 @@
+{
+  "users": [
+    {
+      "user_id": "1",
+      "name": "aman",
+      "username": "aman1",
+      "email": "itsaman@gmail.com",
+      "password": "aman123",
+      "role": "user",
+      "contactnumber": "12345678"
+    },
+    {
+      "user_id": "2",
+      "name": "neha",
+      "username": "neha2",
+      "email": "neha.kapoor@gmail.com",
+      "password": "neha456",
+      "role": "admin",
+      "contactnumber": "87654321"
+    },
+    {
+      "user_id": "3",
+      "name": "raj",
+      "username": "raj3",
+      "email": "raj.verma@yahoo.com",
+      "password": "raj7890",
+      "role": "user",
+      "contactnumber": "99887766"
+    },
+    {
+      "user_id": "4",
+      "name": "sana",
+      "username": "sana4",
+      "email": "sana123@hotmail.com",
+      "password": "sana321",
+      "role": "hotelmanager",
+      "contactnumber": "11223344"
+    },
+    {
+      "user_id": "5",
+      "name": "John Doe",
+      "username": "johnd",
+      "email": "john@example.com",
+      "password": "pass1234",
+      "role": "admin",
+      "contactnumber": "9876543210"
+    },
+    {
+      "user_id": "6",
+      "name": "Does exist",
+      "username": "doesexist",
+      "email": "does@example.com",
+      "password": "pass1235",
+      "role": "user",
+      "contactnumber": "9876543211"
+    },
+    {
+      "user_id": "10",
+      "name": "tanay vora",
+      "username": "johnd",
+      "email": "john@example.com",
+      "password": "pass1234",
+      "role": "admin",
+      "contactnumber": "9876543210"
+    },
+    {
+      "id": "11",
+      "email": "krishdubey12@gmail.com",
+      "password": "pass123",
+      "role": "user",
+      "contactNo": "08869839787",
+      "name": "Krishna Dubey"
+    },
+    {
+      "id": "11",
+      "email": "krishdubey12@gmail.com",
+      "password": "pass123",
+      "role": "user",
+      "contactNo": "08869839787",
+      "name": "Krishna Dubey"
+    }
+  ]
+}
